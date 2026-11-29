@@ -8,7 +8,7 @@
   "results": [
     {
       "cabin": "Economy",
-      "scrapedAt": "2026-11-29T15:01:03.709Z",
+      "scrapedAt": "2026-11-29T23:40:51.038Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=14%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=IX&airline=IX&&sd=&mmb=false",
       "cheapest": {
         "price": 8447,
@@ -18,11 +18,11 @@
         "departTime": "2026-12-14T15:25:00.000+05:30",
         "arriveTime": "2026-12-15T02:20:00.000+05:30"
       },
-      "cardCount": 51
+      "cardCount": 55
     },
     {
       "cabin": "Premium Economy",
-      "scrapedAt": "2026-11-29T15:01:06.974Z",
+      "scrapedAt": "2026-11-29T23:40:54.232Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=PREMIUM_ECONOMY&depart_date=14%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=AI&airline=AI&&sd=&mmb=false",
       "cheapest": {
         "price": 12675.3,
@@ -36,7 +36,7 @@
     },
     {
       "cabin": "Business",
-      "scrapedAt": "2026-11-29T15:01:10.653Z",
+      "scrapedAt": "2026-11-29T23:40:57.653Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Business&depart_date=14%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=AI&airline=AI&&sd=&mmb=false",
       "cheapest": {
         "price": 49327,
@@ -46,7 +46,7 @@
         "departTime": "2026-12-14T19:50:00.000+05:30",
         "arriveTime": "2026-12-15T08:20:00.000+05:30"
       },
-      "cardCount": 30
+      "cardCount": 38
     }
   ]
 }

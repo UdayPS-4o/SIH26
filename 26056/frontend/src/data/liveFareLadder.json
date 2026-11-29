@@ -7,7 +7,7 @@
     {
       "leadDays": 0,
       "departDate": "2026-11-29",
-      "scrapedAt": "2026-11-29T15:00:45.429Z",
+      "scrapedAt": "2026-11-29T23:40:33.834Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=29%2F11%2F2026&from=IDR&to=BLR&intl=false&carrier=&airline=&&sd=&mmb=false",
       "cheapest": null,
       "cardCount": 0
@@ -15,22 +15,22 @@
     {
       "leadDays": 1,
       "departDate": "2026-11-30",
-      "scrapedAt": "2026-11-29T15:00:47.432Z",
+      "scrapedAt": "2026-11-29T23:40:37.761Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=30%2F11%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
-        "price": 14442,
+        "price": 11353,
         "airlineCode": "6E",
         "flightNumber": "6E-6744",
         "stops": 0,
         "departTime": "2026-11-30T21:45:00.000+05:30",
         "arriveTime": "2026-11-30T23:45:00.000+05:30"
       },
-      "cardCount": 26
+      "cardCount": 28
     },
     {
       "leadDays": 7,
       "departDate": "2026-12-06",
-      "scrapedAt": "2026-11-29T15:00:51.571Z",
+      "scrapedAt": "2026-11-29T23:40:41.619Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=06%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
         "price": 12042,
@@ -45,7 +45,7 @@
     {
       "leadDays": 15,
       "departDate": "2026-12-14",
-      "scrapedAt": "2026-11-29T15:00:54.412Z",
+      "scrapedAt": "2026-11-29T23:40:44.636Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=14%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
         "price": 9046,
@@ -55,12 +55,12 @@
         "departTime": "2026-12-14T21:45:00.000+05:30",
         "arriveTime": "2026-12-14T23:45:00.000+05:30"
       },
-      "cardCount": 51
+      "cardCount": 55
     },
     {
       "leadDays": 30,
       "departDate": "2026-12-29",
-      "scrapedAt": "2026-11-29T15:00:57.829Z",
+      "scrapedAt": "2026-11-29T23:40:46.626Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=29%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
         "price": 10115,
@@ -70,12 +70,12 @@
         "departTime": "2026-12-29T21:45:00.000+05:30",
         "arriveTime": "2026-12-29T23:45:00.000+05:30"
       },
-      "cardCount": 55
+      "cardCount": 57
     },
     {
       "leadDays": 45,
       "departDate": "2027-01-13",
-      "scrapedAt": "2026-11-29T15:01:01.622Z",
+      "scrapedAt": "2026-11-29T23:40:49.064Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=13%2F01%2F2027&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
         "price": 8122,
@@ -85,7 +85,7 @@
         "departTime": "2027-01-13T21:45:00.000+05:30",
         "arriveTime": "2027-01-13T23:45:00.000+05:30"
       },
-      "cardCount": 58
+      "cardCount": 57
     }
   ]
 }
