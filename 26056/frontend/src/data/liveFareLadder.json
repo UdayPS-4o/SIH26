@@ -7,52 +7,45 @@
     {
       "leadDays": 0,
       "departDate": "2026-12-08",
-      "scrapedAt": "2026-12-08T01:13:38.169Z",
-      "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=08%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
-      "cheapest": {
-        "price": 12785,
-        "airlineCode": "6E",
-        "flightNumber": "6E-6744",
-        "stops": 0,
-        "departTime": "2026-12-08T21:45:00.000+05:30",
-        "arriveTime": "2026-12-08T23:45:00.000+05:30"
-      },
-      "cardCount": 24
+      "scrapedAt": "2026-12-08T17:38:03.313Z",
+      "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=08%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=&airline=&&sd=&mmb=false",
+      "cheapest": null,
+      "cardCount": 0
     },
     {
       "leadDays": 1,
       "departDate": "2026-12-09",
-      "scrapedAt": "2026-12-08T01:13:43.581Z",
+      "scrapedAt": "2026-12-08T17:38:09.444Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=09%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
-        "price": 8567,
+        "price": 9561,
         "airlineCode": "6E",
         "flightNumber": "6E-6744",
         "stops": 0,
         "departTime": "2026-12-09T21:45:00.000+05:30",
         "arriveTime": "2026-12-09T23:45:00.000+05:30"
       },
-      "cardCount": 42
+      "cardCount": 40
     },
     {
       "leadDays": 7,
       "departDate": "2026-12-15",
-      "scrapedAt": "2026-12-08T01:13:47.616Z",
+      "scrapedAt": "2026-12-08T17:38:13.757Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=15%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
-        "price": 12042,
+        "price": 12785,
         "airlineCode": "6E",
         "flightNumber": "6E-6744",
         "stops": 0,
         "departTime": "2026-12-15T21:45:00.000+05:30",
         "arriveTime": "2026-12-15T23:45:00.000+05:30"
       },
-      "cardCount": 55
+      "cardCount": 52
     },
     {
       "leadDays": 15,
       "departDate": "2026-12-23",
-      "scrapedAt": "2026-12-08T01:13:51.375Z",
+      "scrapedAt": "2026-12-08T17:38:17.489Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=23%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
         "price": 8122,
@@ -62,12 +55,12 @@
         "departTime": "2026-12-23T21:45:00.000+05:30",
         "arriveTime": "2026-12-23T23:45:00.000+05:30"
       },
-      "cardCount": 68
+      "cardCount": 53
     },
     {
       "leadDays": 30,
       "departDate": "2027-01-07",
-      "scrapedAt": "2026-12-08T01:13:54.111Z",
+      "scrapedAt": "2026-12-08T17:38:20.390Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=07%2F01%2F2027&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
         "price": 7708,
@@ -77,22 +70,22 @@
         "departTime": "2027-01-07T21:45:00.000+05:30",
         "arriveTime": "2027-01-07T23:45:00.000+05:30"
       },
-      "cardCount": 50
+      "cardCount": 53
     },
     {
       "leadDays": 45,
       "departDate": "2027-01-22",
-      "scrapedAt": "2026-12-08T01:13:56.913Z",
+      "scrapedAt": "2026-12-08T17:38:23.101Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=22%2F01%2F2027&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
-        "price": 7708,
+        "price": 8122,
         "airlineCode": "6E",
         "flightNumber": "6E-6744",
         "stops": 0,
         "departTime": "2027-01-22T21:45:00.000+05:30",
         "arriveTime": "2027-01-22T23:45:00.000+05:30"
       },
-      "cardCount": 58
+      "cardCount": 51
     }
   ]
 }
