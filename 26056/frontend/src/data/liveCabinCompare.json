@@ -8,21 +8,21 @@
   "results": [
     {
       "cabin": "Economy",
-      "scrapedAt": "2026-12-12T05:02:52.857Z",
+      "scrapedAt": "2026-12-12T21:31:16.929Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Economy&depart_date=27%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=6E&airline=6E&&sd=&mmb=false&stops=0",
       "cheapest": {
-        "price": 10115,
+        "price": 10711,
         "airlineCode": "6E",
         "flightNumber": "6E-6744",
         "stops": 0,
         "departTime": "2026-12-27T21:45:00.000+05:30",
         "arriveTime": "2026-12-27T23:45:00.000+05:30"
       },
-      "cardCount": 66
+      "cardCount": 60
     },
     {
       "cabin": "Premium Economy",
-      "scrapedAt": "2026-12-12T05:02:56.372Z",
+      "scrapedAt": "2026-12-12T21:31:20.130Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=PREMIUM_ECONOMY&depart_date=27%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=AI&airline=AI&&sd=&mmb=false",
       "cheapest": {
         "price": 15146.89,
@@ -32,11 +32,11 @@
         "departTime": "2026-12-27T19:50:00.000+05:30",
         "arriveTime": "2026-12-28T03:50:00.000+05:30"
       },
-      "cardCount": 15
+      "cardCount": 22
     },
     {
       "cabin": "Business",
-      "scrapedAt": "2026-12-12T05:02:59.279Z",
+      "scrapedAt": "2026-12-12T21:31:22.976Z",
       "sourceUrl": "https://www.cleartrip.com/flights/results?adults=1&childs=0&infants=0&class=Business&depart_date=27%2F12%2F2026&from=IDR&to=BLR&intl=false&carrier=AI&airline=AI&&sd=&mmb=false",
       "cheapest": {
         "price": 49327,
@@ -46,7 +46,7 @@
         "departTime": "2026-12-27T16:00:00.000+05:30",
         "arriveTime": "2026-12-28T01:40:00.000+05:30"
       },
-      "cardCount": 30
+      "cardCount": 29
     }
   ]
 }
